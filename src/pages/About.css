@@ -1,0 +1,109 @@
+.about-container {
+  padding: 80px;
+  color: white;
+  background: linear-gradient(135deg, #020617, #1e1b4b);
+  min-height: 100vh;
+}
+
+/* TITLE */
+.about-title {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+/* TOP SECTION */
+.about-top {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+/* IMAGE */
+.about-image img {
+  width: 250px;
+  border-radius: 15px;
+  border: 3px solid #a855f7;
+  transition: 0.3s;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #a855f7;
+}
+
+/* CONTENT */
+.about-content {
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.about-content span {
+  color: #a855f7;
+  font-weight: bold;
+}
+
+/* SECTION */
+.section-title {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 15px #a855f7;
+}
+
+.icon {
+  font-size: 30px;
+  color: #a855f7;
+  margin-bottom: 10px;
+}
+
+/* SKILLS */
+.skills {
+  margin-top: 20px;
+}
+
+.skill {
+  margin-bottom: 15px;
+}
+
+.bar {
+  background: rgba(255,255,255,0.1);
+  height: 8px;
+  border-radius: 10px;
+}
+
+.bar div {
+  height: 8px;
+  background: #a855f7;
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+
+  .about-container {
+    padding: 20px;
+  }
+
+  .about-card {
+    flex-direction: column;
+  }
+}
